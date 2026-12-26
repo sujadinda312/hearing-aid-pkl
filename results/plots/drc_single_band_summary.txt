@@ -1,10 +1,10 @@
 Single-band DRC test: fs = 16000 Hz, threshold = -30 dBFS RMS, attack tau = 5 ms, release tau = 100 ms
 H-04 ratio 2:1: measured 2.00:1 (slope 0.500), within 10%: PASS
 H-04 ratio 3:1: measured 3.00:1 (slope 0.333), within 10%: PASS
-H-04 attack (63% of step): 10.75 ms, target <= 10 ms: FAIL
-H-04 release (63% of decay): 99.9 ms, target 50 to 150 ms: PASS
-Check: steady gain reduction at -10 dBFS = 11.16 dB (expected 10.00 dB): FAIL
-H-05 output peak = -10.02 dBFS, target <= -3 dBFS: PASS
+H-04 attack (63% of step): 5.25 ms, target <= 10 ms: PASS
+H-04 release (63% of decay): 100.2 ms, target 50 to 150 ms: PASS
+Check: steady gain reduction at -10 dBFS = 10.00 dB (expected 10.00 dB): PASS
+H-05 output peak = -6.68 dBFS, target <= -3 dBFS: PASS
 H-05 clipped samples = 0, target 0: PASS
 H-01 algorithmic latency = 0 samples (no lookahead)
-Overall: FAIL
+Overall: PASS
